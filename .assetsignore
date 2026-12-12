@@ -1,0 +1,16 @@
+# Files in the assets directory that should not be served publicly.
+.git
+.gitignore
+node_modules
+scripts
+package.json
+package-lock.json
+.env
+wrangler.jsonc
+.assetsignore
+*.md
+
+# source images that are not referenced by the site
+ChatGPT Image*.png
+DARSHAN.png
+WhatsApp Image*.jpeg
