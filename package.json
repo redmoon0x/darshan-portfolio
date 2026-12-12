@@ -1,0 +1,9 @@
+{
+  "name": "darshan-portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:env": "node scripts/build-env.mjs",
+    "start": "npm run build:env && npx --yes serve -l 5173 ."
+  }
+}
